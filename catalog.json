@@ -1,0 +1,410 @@
+{
+  "schema": "my-song.cloud-gallery.v1",
+  "updatedAt": "2026-12-27T15:04:21Z",
+  "folderId": "1ju2eOcsDbQCR-6e4KW2M7DHy3ROWD_ZV",
+  "folderUrl": "https://drive.google.com/drive/folders/1ju2eOcsDbQCR-6e4KW2M7DHy3ROWD_ZV",
+  "count": 40,
+  "readyCount": 40,
+  "items": [
+    {
+      "id": "ad045b2dc642e01f",
+      "title": "當你孤單你會想起誰",
+      "file": "當你孤單你會想起誰－光影電影版MV.mp4",
+      "duration": 253.811,
+      "modified": 1798373959491,
+      "size": 277490530,
+      "cover": "./covers/ad045b2dc642e01f.jpg",
+      "driveId": "1KTzZFNTqbtOPdocbT7njIwhmsMhfu1Jg"
+    },
+    {
+      "id": "5e7a22801088fe55",
+      "title": "囚鳥",
+      "file": "囚鳥_MV.mp4",
+      "duration": 285.66,
+      "modified": 1798361531618,
+      "size": 302082503,
+      "cover": "./covers/5e7a22801088fe55.jpg",
+      "driveId": "15WVXecHLXOADhEA2CszF-hllzUXuFuHO"
+    },
+    {
+      "id": "257639fe1ba6f194",
+      "title": "廣寒宮",
+      "file": "廣寒宮_MV.mp4",
+      "duration": 212.927,
+      "modified": 1798342953700,
+      "size": 166824986,
+      "cover": "./covers/257639fe1ba6f194.jpg",
+      "driveId": "1lYyr3E0S6e6vTqRB_rDsCBriDj1cggo9"
+    },
+    {
+      "id": "f124733f19aa3747",
+      "title": "那些年",
+      "file": "那些年_MV.mp4",
+      "duration": 368.776,
+      "modified": 1798286095945,
+      "size": 393592974,
+      "cover": "./covers/f124733f19aa3747.jpg",
+      "driveId": "1pQvmO5c2RyXPYneGyfm6GHmKNvjWWVaS"
+    },
+    {
+      "id": "0473995fdf8f4a20",
+      "title": "愛到才知痛",
+      "file": "愛到才知痛－光影電影版MV.mp4",
+      "duration": 269.177,
+      "modified": 1798261062086,
+      "size": 333378781,
+      "cover": "./covers/0473995fdf8f4a20.jpg",
+      "driveId": "1Tna5u2p8WFOie0lH9uQb8bHviEyz6OOH"
+    },
+    {
+      "id": "7060882420c7e0e1",
+      "title": "情歌",
+      "file": "情歌－光影電影版MV.mp4",
+      "duration": 260.1,
+      "modified": 1798207415310,
+      "size": 362791163,
+      "cover": "./covers/7060882420c7e0e1.jpg",
+      "driveId": "1hZV5GbYJAU9yKTTSAV_DO7BZYt7a2LJg"
+    },
+    {
+      "id": "f2d447d268348a68",
+      "title": "小幸運",
+      "file": "小幸運－光影電影版MV.mp4",
+      "duration": 263.133,
+      "modified": 1798189602409,
+      "size": 458211780,
+      "cover": "./covers/f2d447d268348a68.jpg",
+      "driveId": "1BeYT532RnD8Z_LZJwr8EkobkZ5Nb4WC5"
+    },
+    {
+      "id": "d768dd0f90b74cb2",
+      "title": "趁早",
+      "file": "趁早－光影電影版MV.mp4",
+      "duration": 298.367,
+      "modified": 1798121131296,
+      "size": 433176362,
+      "cover": "./covers/d768dd0f90b74cb2.jpg",
+      "driveId": "1bs7nsHxJO6KmMzl775vVOjjQoF2mcxgY"
+    },
+    {
+      "id": "79de1a58863d3861",
+      "title": "小小的太陽",
+      "file": "小小的太陽－光影電影版MV.mp4",
+      "duration": 298.633,
+      "modified": 1798111451112,
+      "size": 515902368,
+      "cover": "./covers/79de1a58863d3861.jpg",
+      "driveId": "1YkW8nULQlMReJTDCpD7VprudUs8L_-4o"
+    },
+    {
+      "id": "c269300298101114",
+      "title": "琵琶曲",
+      "file": "琵琶曲－光影電影版MV（穩定轉場）.mp4",
+      "duration": 216.64,
+      "modified": 1798093777966,
+      "size": 467232555,
+      "cover": "./covers/c269300298101114.jpg",
+      "driveId": "1s_88_xE5kDxRWFJToXUXev82tM2BghJv"
+    },
+    {
+      "id": "6dd439631b853b60",
+      "title": "城裡的月光",
+      "file": "城裡的月光－光影電影版MV.mp4",
+      "duration": 321.333,
+      "modified": 1798059147165,
+      "size": 578184241,
+      "cover": "./covers/6dd439631b853b60.jpg",
+      "driveId": "1EUrAZHO_aJFDyhk0hdY1N25NHrzSf4X8"
+    },
+    {
+      "id": "9711bc4b7561c2a5",
+      "title": "雨水我問你",
+      "file": "雨水我問你－光影電影版MV.mp4",
+      "duration": 264.615,
+      "modified": 1798027055242,
+      "size": 543338880,
+      "cover": "./covers/9711bc4b7561c2a5.jpg",
+      "driveId": "1svKc78I2Brmfm7tg-2W7wYqoU2FmCoAR"
+    },
+    {
+      "id": "08b988fd7dabceb6",
+      "title": "佳人相思情",
+      "file": "佳人相思情－SIGN2MV版.mp4",
+      "duration": 274.417,
+      "modified": 1797947290939,
+      "size": 300641677,
+      "cover": "./covers/08b988fd7dabceb6.jpg",
+      "driveId": "1Un5rsI1mbwFP8GjXFlFeky0Z45frHEio"
+    },
+    {
+      "id": "45bf5546e70dd5cd",
+      "title": "約定",
+      "file": "約定－光影電影版MV.mp4",
+      "duration": 256.1,
+      "modified": 1797937857066,
+      "size": 545549077,
+      "cover": "./covers/45bf5546e70dd5cd.jpg",
+      "driveId": "1wojCcYq2QAb9lCjMJovQ-yFU5HfhZ46W"
+    },
+    {
+      "id": "f31553733929e087",
+      "title": "黃昏的故鄉",
+      "file": "黃昏的故鄉－光影電影版MV.mp4",
+      "duration": 203.333,
+      "modified": 1797932394135,
+      "size": 401081105,
+      "cover": "./covers/f31553733929e087.jpg",
+      "driveId": "1M1as10KyMsAakbStGjRdJy2BHVSjXkga"
+    },
+    {
+      "id": "28c7df83eb07ed07",
+      "title": "勇氣",
+      "file": "勇氣－光影電影版MV.mp4",
+      "duration": 241.012,
+      "modified": 1797854690954,
+      "size": 461470167,
+      "cover": "./covers/28c7df83eb07ed07.jpg",
+      "driveId": "1uYiysZcAyEzDYVVRaUmttOHJJPoXjKUz"
+    },
+    {
+      "id": "bc817297d82d37b1",
+      "title": "剪愛",
+      "file": "剪愛－光影電影版MV.mp4",
+      "duration": 278.477,
+      "modified": 1797830530891,
+      "size": 515178540,
+      "cover": "./covers/bc817297d82d37b1.jpg",
+      "driveId": "15sJMcDKs9iTPV9QCouGsnQ8iE_LaUaum"
+    },
+    {
+      "id": "9582b9dd04f71086",
+      "title": "茫茫到深更",
+      "file": "茫茫到深更－光影電影版MV.mp4",
+      "duration": 266.613,
+      "modified": 1797817236199,
+      "size": 445381047,
+      "cover": "./covers/9582b9dd04f71086.jpg",
+      "driveId": "1JsFouXSp7e_1JBdqazgnHX-t9G_joLQi"
+    },
+    {
+      "id": "ca1533f541ab2349",
+      "title": "I Believe",
+      "file": "I Believe－光影電影版MV.mp4",
+      "duration": 288.81,
+      "modified": 1797736067544,
+      "size": 506747909,
+      "cover": "./covers/ca1533f541ab2349.jpg",
+      "driveId": "1hBJ4uLcccBGm0hNx6kahTujGJZFQ0oZ6"
+    },
+    {
+      "id": "bc8e957c4aee51a2",
+      "title": "情難枕",
+      "file": "情難枕_MV.mp4",
+      "duration": 287.86,
+      "modified": 1797716018213,
+      "size": 310706846,
+      "cover": "./covers/bc8e957c4aee51a2.jpg",
+      "driveId": "10vI3C8Rbc44VbIfiK7srUm9fp7gVdcuz"
+    },
+    {
+      "id": "c95340944009b0fc",
+      "title": "國境之南",
+      "file": "國境之南－光影電影版MV（潮汐・去掃影）.mp4",
+      "duration": 223.2,
+      "modified": 1797675274513,
+      "size": 426890749,
+      "cover": "./covers/c95340944009b0fc.jpg",
+      "driveId": "1vROGzWvzdidMe_QRsycu1oyKagN48dDL"
+    },
+    {
+      "id": "0cd441b6b3c2924f",
+      "title": "你不知道的事",
+      "file": "你不知道的事－光影電影版MV.mp4",
+      "duration": 282.581,
+      "modified": 1797650183050,
+      "size": 477966379,
+      "cover": "./covers/0cd441b6b3c2924f.jpg",
+      "driveId": "1qfLQO_TpEycIbMMxkVnWs2eIWz8RQXqP"
+    },
+    {
+      "id": "256fed1db6a23040",
+      "title": "夏天的風",
+      "file": "夏天的風－光影電影版MV.mp4",
+      "duration": 238.934,
+      "modified": 1797592581443,
+      "size": 478297097,
+      "cover": "./covers/256fed1db6a23040.jpg",
+      "driveId": "1CA9R630qH45onpBmyUypRHtHHmPfNmZs"
+    },
+    {
+      "id": "c4709fc45de642d7",
+      "title": "夢醒時分",
+      "file": "夢醒時分－光影電影版MV.mp4",
+      "duration": 235.267,
+      "modified": 1797569929243,
+      "size": 470009545,
+      "cover": "./covers/c4709fc45de642d7.jpg",
+      "driveId": "1NyS9uiX--7FzgPKy48SzVhVyfrNQn8iN"
+    },
+    {
+      "id": "38bb8ec31525450e",
+      "title": "行船人的純情曲",
+      "file": "行船人的純情曲－光影電影版MV.mp4",
+      "duration": 235.334,
+      "modified": 1797555350744,
+      "size": 468997446,
+      "cover": "./covers/38bb8ec31525450e.jpg",
+      "driveId": "1bmAaPDr8aSxQsBYVGFwJZbhV41OKEJeg"
+    },
+    {
+      "id": "57ebf9328eba1d98",
+      "title": "心太軟",
+      "file": "心太軟－光影電影版MV（總該、心太修正版）.mp4",
+      "duration": 352.7,
+      "modified": 1797502780073,
+      "size": 656600183,
+      "cover": "./covers/57ebf9328eba1d98.jpg",
+      "driveId": "17gdvmQimNspHdTrksYerl7tGi74lySgd"
+    },
+    {
+      "id": "d7ed164c2ee5ede3",
+      "title": "默",
+      "file": "默－光影電影版MV.mp4",
+      "duration": 324.167,
+      "modified": 1797493869631,
+      "size": 553097994,
+      "cover": "./covers/d7ed164c2ee5ede3.jpg",
+      "driveId": "1pFombW8X08QcLXQrM8pItaMCoXBtfw6u"
+    },
+    {
+      "id": "af4a9b7db8167f42",
+      "title": "予君書",
+      "file": "予君書－光影電影版MV（升1Key）.mp4",
+      "duration": 203.567,
+      "modified": 1797432689640,
+      "size": 624893547,
+      "cover": "./covers/af4a9b7db8167f42.jpg",
+      "driveId": "1kD7WqrV7sl3oleqcogi2oy4YzZR3zpXy"
+    },
+    {
+      "id": "0ecb2e722532989d",
+      "title": "寶貝",
+      "file": "寶貝－北歐父女漫畫版MV（C去悶清透版）.mp4",
+      "duration": 146.334,
+      "modified": 1797431468046,
+      "size": 530912189,
+      "cover": "./covers/0ecb2e722532989d.jpg",
+      "driveId": "1A-tk1P418w93HIwGCcaXhH6mhYK5cngE"
+    },
+    {
+      "id": "993e64341121e4ad",
+      "title": "情書",
+      "file": "情書－自然光電影版MV.mp4",
+      "duration": 245.8,
+      "modified": 1797393496248,
+      "size": 322137868,
+      "cover": "./covers/993e64341121e4ad.jpg",
+      "driveId": "1bJkAZmCyale97k0noVz_KSXCouGuas6z"
+    },
+    {
+      "id": "57c2e1b7e63278d6",
+      "title": "惜別的海岸",
+      "file": "惜別的海岸－光影電影版MV.mp4",
+      "duration": 226.4,
+      "modified": 1797314627263,
+      "size": 395425465,
+      "cover": "./covers/57c2e1b7e63278d6.jpg",
+      "driveId": "1eWwEY5pdODfqQSUThlPcaiVVkJf6ed5L"
+    },
+    {
+      "id": "3a621a78e8fc8267",
+      "title": "莫問歸期",
+      "file": "莫問歸期－光影電影版＋微表情MV.mp4",
+      "duration": 217.1,
+      "modified": 1797305973518,
+      "size": 315471683,
+      "cover": "./covers/3a621a78e8fc8267.jpg",
+      "driveId": "19yP-P40W82a3-lLcokcsVLDaDbtmrZ_2"
+    },
+    {
+      "id": "64d564f6bc1dcf4b",
+      "title": "殘缺的溫柔",
+      "file": "殘缺的溫柔－光影電影版MV（雨夜版４）.mp4",
+      "duration": 273.434,
+      "modified": 1797261023865,
+      "size": 582334538,
+      "cover": "./covers/64d564f6bc1dcf4b.jpg",
+      "driveId": "1ElqVdcDtzCa69JSjXnfFIRvkX0QT--_M"
+    },
+    {
+      "id": "9df32bfad26b1937",
+      "title": "有沒有一首歌會讓你想起我",
+      "file": "有沒有一首歌會讓你想起我－青春校園MV（全曲動態試驗版）.mp4",
+      "duration": 283.7,
+      "modified": 1797231116660,
+      "size": 552450410,
+      "cover": "./covers/9df32bfad26b1937.jpg",
+      "driveId": "1RPwxPjRx_tK0X05jsR-hebSY_h3PGk__"
+    },
+    {
+      "id": "174c194fe64f6a34",
+      "title": "月亮代表我的心",
+      "file": "月亮代表我的心－淡水月夜MV（人聲加強・第二次有字校音版）.mp4",
+      "duration": 205.7,
+      "modified": 1797218745910,
+      "size": 301051344,
+      "cover": "./covers/174c194fe64f6a34.jpg",
+      "driveId": "1ONR-o6cd_p2xEYv-lTDWRXpL9c8EHiTQ"
+    },
+    {
+      "id": "8b1b3cfcddab58d2",
+      "title": "非常女",
+      "file": "非常女－仙劍奇俠MV（男聲精修版）.mp4",
+      "duration": 170.0,
+      "modified": 1797174818174,
+      "size": 222270421,
+      "cover": "./covers/8b1b3cfcddab58d2.jpg",
+      "driveId": "1yBP0SFeJTFdsJIQVQ7YMGdDaQRKiUKtc"
+    },
+    {
+      "id": "8ba4322615b07fd6",
+      "title": "惡作劇",
+      "file": "惡作劇－台灣清新風MV（C人聲穩定版）.mp4",
+      "duration": 225.667,
+      "modified": 1797167550699,
+      "size": 299863572,
+      "cover": "./covers/8ba4322615b07fd6.jpg",
+      "driveId": "1-JaMkZ8l56xDH96qcgOcsOz9YX9q_TlZ"
+    },
+    {
+      "id": "dd753fb168494832",
+      "title": "關山酒",
+      "file": "關山酒－古風插畫MV（男聲精修版）.mp4",
+      "duration": 235.534,
+      "modified": 1797126170048,
+      "size": 544528346,
+      "cover": "./covers/dd753fb168494832.jpg",
+      "driveId": "1Or7mOgp1ZHkb22FEe-mDKs5sfzDyGeKe"
+    },
+    {
+      "id": "ae139e4cb693e960",
+      "title": "媽媽請你也保重",
+      "file": "媽媽請你也保重－流光漸層MV（男聲精修版）.mp4",
+      "duration": 220.034,
+      "modified": 1797081884265,
+      "size": 262815617,
+      "cover": "./covers/ae139e4cb693e960.jpg",
+      "driveId": "17rLu8kzvnLoyy4NXXTwccDqSfJ6JLebL"
+    },
+    {
+      "id": "e74c99af09354baf",
+      "title": "追追追",
+      "file": "追追追－古裝流光MV（男聲精修版）.mp4",
+      "duration": 281.034,
+      "modified": 1797080466071,
+      "size": 461690167,
+      "cover": "./covers/e74c99af09354baf.jpg",
+      "driveId": "10Zy7WzusycxtCVWe-Q29GVqyOIcYG7ZA"
+    }
+  ]
+}
