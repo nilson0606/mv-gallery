@@ -64,12 +64,7 @@ function paint() {
     for (const a of card.querySelectorAll('a.poster, a.one')) {
       a.title = item.driveId ? '播放 ' + item.title : '此影片尚未上傳至 Google Drive'
       a.setAttribute('aria-label', a.title)
-      if (item.driveId) {
-        a.href = driveView(item.driveId)
-      } else {
-        a.href = '#'
-        a.removeAttribute('target')
-      }
+      a.href = item.driveId ? driveView(item.driveId) : '#'
       a.onclick = e => {
         if (!item.driveId) {
           e.preventDefault()
@@ -101,6 +96,8 @@ async function reload(announce = false) {
     const fl = $('driveFolderLink')
     if (catalog.folderUrl) {
       fl.href = catalog.folderUrl
+      if (isPhone()) fl.removeAttribute('target')
+      else fl.target = '_blank'
       fl.hidden = false
     } else fl.hidden = true
     paint()
@@ -154,6 +151,9 @@ function start(list, focusId = null) {
 }
 
 function syncStage(x) {
+  const od = $('openDrive')
+  if (isPhone()) od.removeAttribute('target')
+  else od.target = '_blank'
   const phoneMode = isPhone() && !preferInline
   $('player').classList.toggle('stage-mode', phoneMode)
   if (phoneMode) {
@@ -254,7 +254,7 @@ function init() {
     if (document.querySelector('dialog[open]')) return
     if (e.key === '/' && e.target !== $('search')) { e.preventDefault(); $('search').focus() }
   })
-  window.addEventListener('pageshow', e => { if (e.persisted) reload() })
+  window.addEventListener('pageshow', e => { if (e.persisted && !items.length) reload() })
   reload()
 }
 

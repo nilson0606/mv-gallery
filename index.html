@@ -21,8 +21,8 @@
 <meta name="twitter:image" content="https://nilson0606.github.io/mv-gallery/og-cover.jpg?v=1">
 <link rel="apple-touch-icon" sizes="180x180" href="./apple-touch-icon.png">
 <link rel="icon" href="./mark.svg">
-<link rel="stylesheet" href="./style.css?v=6">
-<script defer src="./app.js?v=6"></script>
+<link rel="stylesheet" href="./style.css?v=7">
+<script defer src="./app.js?v=7"></script>
 </head>
 <body>
 <svg class="defs" xmlns="http://www.w3.org/2000/svg" aria-hidden="true">
@@ -71,12 +71,12 @@
     </div>
   </div>
   <div id="mobileStage" class="mobile-stage" hidden>
-    <a id="stagePosterLink" class="stage-media" href="#" target="_blank" rel="noopener" aria-label="在 Google Drive 播放">
+    <a id="stagePosterLink" class="stage-media" href="#" aria-label="在 Google Drive 播放">
       <img id="stagePoster" alt="">
       <time id="stageDuration"></time>
     </a>
     <div class="stage-bar">
-      <a id="stageLaunch" class="stage-play" href="#" target="_blank" rel="noopener">
+      <a id="stageLaunch" class="stage-play" href="#">
         <svg><use href="#i-play"/></svg><span>在 Google Drive 乾淨播放</span>
       </a>
       <button id="stageInline" type="button" class="stage-inline">頁內預覽</button>
@@ -85,7 +85,7 @@
   <iframe id="playerFrame" class="player-frame" src="about:blank" allow="autoplay; fullscreen" allowfullscreen referrerpolicy="no-referrer" title="MV 播放器"></iframe>
   <div id="inlineSwitchBar" class="inline-switch" hidden>
     <span>控制列遮住畫面？</span>
-    <a id="inlineOpenDrive" href="#" target="_blank" rel="noopener">在 Google Drive 乾淨播放 ↗</a>
+    <a id="inlineOpenDrive" href="#">在 Google Drive 乾淨播放 ↗</a>
     <button id="stageBack" type="button">返回封面</button>
   </div>
   <div class="transport"><button id="prev"><svg><use href="#i-next"/></svg>上一首</button><span id="position"></span><button id="next">下一首<svg><use href="#i-next"/></svg></button></div>
@@ -95,13 +95,13 @@
 <div id="toast" role="status" hidden><span></span><button aria-label="關閉提示" id="dismiss"><svg><use href="#i-x"/></svg></button></div>
 <template id="card"><article>
   <div class="art">
-    <a class="poster" tabindex="-1" href="#" target="_blank" rel="noopener"><svg><use href="#i-note"/></svg><img alt="" loading="lazy" decoding="async"></a>
+    <a class="poster" tabindex="-1" href="#"><svg><use href="#i-note"/></svg><img alt="" loading="lazy" decoding="async"></a>
     <label class="tick"><input type="checkbox"><svg><use href="#i-check"/></svg></label>
     <time></time>
   </div>
   <div class="track">
     <div class="details"><h2></h2><div class="meta"><span class="source"></span><span class="date"></span></div></div>
-    <a class="one" href="#" target="_blank" rel="noopener"><svg><use href="#i-play"/></svg></a>
+    <a class="one" href="#"><svg><use href="#i-play"/></svg></a>
   </div>
 </article></template>
 </body>
