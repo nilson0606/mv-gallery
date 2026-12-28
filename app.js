@@ -8,7 +8,9 @@ const mkBtn = (title, fn) => {
   return b
 }
 
-let catalog = null, items = [], shown = [], picked = new Set(), playlist = [], index = 0, timer, busy = false, initialDeepLinked = false
+let catalog = null, items = [], shown = [], picked = new Set(), playlist = [], index = 0, timer, busy = false, initialDeepLinked = false, preferInline = false
+
+const isPhone = () => window.matchMedia('(max-width: 620px), (max-height: 520px) and (pointer: coarse)').matches
 
 const clock = s => Math.floor(Math.round(s) / 60) + ':' + String(Math.round(s) % 60).padStart(2, '0')
 const date = n => new Date(n).toLocaleDateString('sv-SE').replaceAll('-', '.')
@@ -124,6 +126,7 @@ function start(list, focusId = null) {
     flash('選取的影片尚未上傳至 Google Drive，請稍後重新整理')
     return
   }
+  preferInline = false
   playlist = playable
   $('player').showModal()
   $('queue').replaceChildren(...playlist.map((x, i) => mkBtn((i + 1) + '　' + x.title, () => jump(i))))
@@ -133,6 +136,29 @@ function start(list, focusId = null) {
   document.querySelector('.transport').hidden = !multi
   const startIdx = focusId ? Math.max(0, playable.findIndex(x => x.id === focusId)) : 0
   jump(startIdx)
+}
+
+function syncStage(x) {
+  const phoneMode = isPhone() && !preferInline
+  $('player').classList.toggle('stage-mode', phoneMode)
+  if (phoneMode) {
+    $('mobileStage').hidden = false
+    $('stagePoster').src = x.cover
+    $('stageLaunch').href = driveView(x.driveId)
+    $('stageDuration').textContent = clock(x.duration)
+    frame.hidden = true
+    frame.src = 'about:blank'
+    $('inlineSwitchBar').hidden = true
+    $('queueHint').textContent = '點上方按鈕進 Google Drive 乾淨觀看，看完返回點「下一首」或下方歌單切換'
+  } else {
+    $('mobileStage').hidden = true
+    frame.hidden = false
+    const target = drivePreview(x.driveId)
+    if (frame.src !== target) frame.src = target
+    $('inlineSwitchBar').hidden = !isPhone()
+    $('inlineOpenDrive').href = driveView(x.driveId)
+    $('queueHint').textContent = 'Google Drive 內嵌播放不支援自動跳首，播完請按「下一首」或點下方歌單切換'
+  }
 }
 
 function jump(i) {
@@ -150,7 +176,7 @@ function jump(i) {
   if (!list.hidden && list.children[i]) {
     list.scrollTop = list.children[i].offsetTop - list.children[0].offsetTop
   }
-  frame.src = drivePreview(x.driveId)
+  syncStage(x)
 }
 
 async function copyShareLink() {
@@ -190,9 +216,16 @@ function init() {
   $('next').onclick = () => jump(index + 1)
   $('prev').onclick = () => jump(index - 1)
   $('shareSong').onclick = copyShareLink
+  $('stageInline').onclick = () => { preferInline = true; if (playlist[index]) syncStage(playlist[index]) }
+  $('stageBack').onclick = () => { preferInline = false; if (playlist[index]) syncStage(playlist[index]) }
   $('player').onclose = () => {
     playlist = []
+    preferInline = false
+    $('mobileStage').hidden = true
+    $('inlineSwitchBar').hidden = true
+    frame.hidden = false
     frame.src = 'about:blank'
+    $('player').classList.remove('stage-mode')
   }
   $('refresh').onclick = () => reload(true)
   $('dismiss').onclick = () => $('toast').hidden = true
