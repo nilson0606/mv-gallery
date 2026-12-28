@@ -116,11 +116,12 @@ dialog p,#playingInfo{font-size:14px;color:#b8bdc9;line-height:1.7;margin-top:8p
 .line{margin:0 1px}#selected{font-size:12px}.choose{gap:6px}.grid{gap:22px 13px}
 .track{padding:8px 0 0;gap:4px}.meta{font-size:11px}.date{display:none}h2{font-size:15px}.one{width:30px;height:30px}.one svg{width:15px}
 .tick{width:36px;height:36px}.tick input{width:17px;height:17px}.art{border-radius:9px}time{bottom:5px;right:5px;font-size:11px}
-#count{font-size:12px;line-height:23px;padding:0 8px}.transport{gap:2px}.transport button{font-size:14px;padding:0 8px}
+#count{font-size:12px;line-height:23px;padding:0 8px}.transport{gap:2px;padding:4px 8px}.transport button{font-size:14px;height:34px;padding:0 8px}
 .player-actions button span,.player-actions .ext-link span{display:none}
-#player{width:98vw;max-height:94dvh;border-radius:14px}#player .dialogHead{padding:10px 12px}
-.player-frame{aspect-ratio:auto;height:clamp(300px,calc(56.25vw + 116px),58dvh);max-height:none}
-#queue{max-height:20dvh}
+#player{width:98vw;max-height:96dvh;border-radius:14px}#player .dialogHead{padding:8px 12px}#player .dialogHead h2{font-size:17px;line-height:1.3}#playingInfo{font-size:12px}
+.player-frame{aspect-ratio:auto;height:clamp(440px,calc(56.25vw + 230px),66dvh);max-height:none}
+.queue-hint{font-size:11.5px;line-height:1.35;padding:0 10px 6px}
+#queue{max-height:16dvh}
 }
 @media(max-height:520px) and (orientation:landscape){#player{width:min(96vw,140vh);max-height:96dvh}.player-frame{aspect-ratio:auto;height:74dvh;max-height:74dvh}}
 @media(max-width:370px){.grid{grid-template-columns:1fr}.toolbar button{padding:0 7px}.line{display:none}.date{display:inline}}
