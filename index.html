@@ -21,8 +21,8 @@
 <meta name="twitter:image" content="https://nilson0606.github.io/mv-gallery/og-cover.jpg?v=1">
 <link rel="apple-touch-icon" sizes="180x180" href="./apple-touch-icon.png">
 <link rel="icon" href="./mark.svg">
-<link rel="stylesheet" href="./style.css?v=5">
-<script defer src="./app.js?v=5"></script>
+<link rel="stylesheet" href="./style.css?v=6">
+<script defer src="./app.js?v=6"></script>
 </head>
 <body>
 <svg class="defs" xmlns="http://www.w3.org/2000/svg" aria-hidden="true">
@@ -95,13 +95,13 @@
 <div id="toast" role="status" hidden><span></span><button aria-label="關閉提示" id="dismiss"><svg><use href="#i-x"/></svg></button></div>
 <template id="card"><article>
   <div class="art">
-    <button class="poster" tabindex="-1"><svg><use href="#i-note"/></svg><img alt="" loading="lazy" decoding="async"></button>
+    <a class="poster" tabindex="-1" href="#" target="_blank" rel="noopener"><svg><use href="#i-note"/></svg><img alt="" loading="lazy" decoding="async"></a>
     <label class="tick"><input type="checkbox"><svg><use href="#i-check"/></svg></label>
     <time></time>
   </div>
   <div class="track">
     <div class="details"><h2></h2><div class="meta"><span class="source"></span><span class="date"></span></div></div>
-    <button class="one"><svg><use href="#i-play"/></svg></button>
+    <a class="one" href="#" target="_blank" rel="noopener"><svg><use href="#i-play"/></svg></a>
   </div>
 </article></template>
 </body>

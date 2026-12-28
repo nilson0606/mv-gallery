@@ -61,10 +61,25 @@ function paint() {
     card.querySelector('.source').textContent = item.driveId ? 'Google Drive' : '上傳中'
     card.querySelector('.date').textContent = date(item.modified)
     card.title = item.title + ' · ' + size(item.size)
-    for (const b of card.querySelectorAll('button')) {
-      b.title = item.driveId ? '播放 ' + item.title : '此影片尚未上傳至 Google Drive'
-      b.setAttribute('aria-label', b.title)
-      b.onclick = () => start(shown, item.id)
+    for (const a of card.querySelectorAll('a.poster, a.one')) {
+      a.title = item.driveId ? '播放 ' + item.title : '此影片尚未上傳至 Google Drive'
+      a.setAttribute('aria-label', a.title)
+      if (item.driveId) {
+        a.href = driveView(item.driveId)
+      } else {
+        a.href = '#'
+        a.removeAttribute('target')
+      }
+      a.onclick = e => {
+        if (!item.driveId) {
+          e.preventDefault()
+          flash('這部影片還在背景上傳至 Google Drive，請稍後重新整理')
+          return
+        }
+        if (isPhone() || e.metaKey || e.ctrlKey || e.shiftKey || e.altKey || e.button !== 0) return
+        e.preventDefault()
+        start(shown, item.id)
+      }
     }
     frag.append(card)
   }
