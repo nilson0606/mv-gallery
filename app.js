@@ -144,6 +144,7 @@ function syncStage(x) {
   if (phoneMode) {
     $('mobileStage').hidden = false
     $('stagePoster').src = x.cover
+    $('stagePosterLink').href = driveView(x.driveId)
     $('stageLaunch').href = driveView(x.driveId)
     $('stageDuration').textContent = clock(x.duration)
     frame.hidden = true

@@ -21,8 +21,8 @@
 <meta name="twitter:image" content="https://nilson0606.github.io/mv-gallery/og-cover.jpg?v=1">
 <link rel="apple-touch-icon" sizes="180x180" href="./apple-touch-icon.png">
 <link rel="icon" href="./mark.svg">
-<link rel="stylesheet" href="./style.css?v=4">
-<script defer src="./app.js?v=4"></script>
+<link rel="stylesheet" href="./style.css?v=5">
+<script defer src="./app.js?v=5"></script>
 </head>
 <body>
 <svg class="defs" xmlns="http://www.w3.org/2000/svg" aria-hidden="true">
@@ -71,14 +71,15 @@
     </div>
   </div>
   <div id="mobileStage" class="mobile-stage" hidden>
-    <img id="stagePoster" alt="">
-    <div class="stage-scrim"></div>
-    <div class="stage-overlay">
+    <a id="stagePosterLink" class="stage-media" href="#" target="_blank" rel="noopener" aria-label="在 Google Drive 播放">
+      <img id="stagePoster" alt="">
+      <time id="stageDuration"></time>
+    </a>
+    <div class="stage-bar">
       <a id="stageLaunch" class="stage-play" href="#" target="_blank" rel="noopener">
         <svg><use href="#i-play"/></svg><span>在 Google Drive 乾淨播放</span>
       </a>
-      <div class="stage-sub"><span id="stageDuration"></span><span>·</span><span>全螢幕無控制列遮擋</span></div>
-      <button id="stageInline" type="button" class="stage-inline">改用頁內預覽</button>
+      <button id="stageInline" type="button" class="stage-inline">頁內預覽</button>
     </div>
   </div>
   <iframe id="playerFrame" class="player-frame" src="about:blank" allow="autoplay; fullscreen" allowfullscreen referrerpolicy="no-referrer" title="MV 播放器"></iframe>
